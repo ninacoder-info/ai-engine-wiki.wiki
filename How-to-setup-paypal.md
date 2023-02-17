@@ -14,7 +14,7 @@ There is 2 type of app, make sure you choose LIVE (if you don't want to test wit
 
 Copy your Client ID and Secret Key.
 
-Open .env (the file located in the root of Music Engine Project). Find PAYPAL_APP_CLIENT_ID and PAYPAL_APP_SECRET then fill up your key.
+Open .env (the file located in the root of AI Engine Project). Find PAYPAL_APP_CLIENT_ID and PAYPAL_APP_SECRET then fill up your key.
 
     PAYPAL_APP_CLIENT_ID=ATukahwfoawChOh5GaSDnwWXVcfrZ0fIKmHsIJbC2onGh_fmIJIWy01EgrXqcfVSsawf
     PAYPAL_APP_SECRET=INWFNDJF32hbfWupKjCj-oiE4XVkUzKPSgHBNV61yoqMoHzHGrB9YqHM4wq9hbd6ZlLcI_iHWHDG
